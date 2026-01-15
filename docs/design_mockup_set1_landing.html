@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldScope - Landing Page 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to bottom, #e0f2fe, #ffffff); /* Soft blue to white gradient for clouds */
+        }
+        .container-bg {
+            background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent white for content box */
+        }
+        .boy-telescope {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideInUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .animate-slide-in-up {
+            animation: slideInUp 0.8s ease-out forwards;
+            animation-delay: 0.5s;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen font-sans text-gray-800">
+    <div class="text-center p-8 md:p-12 rounded-2xl shadow-xl container-bg max-w-4xl mx-4 animate-fade-in">
+        <img src="../../public/worldscope-logo.svg" alt="WorldScope Logo" class="mx-auto h-20 md:h-28 mb-6 animate-slide-in-up" style="animation-delay: 0.2s;">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-blue-700 mb-4 animate-slide-in-up" style="animation-delay: 0.4s;">WorldScope</h1>
+        <p class="text-xl md:text-2xl text-gray-600 mb-10 animate-slide-in-up" style="animation-delay: 0.6s;">세계를 들여다보는 아침</p>
+        <img src="../../public/boy-with-telescope.svg" alt="Boy with Telescope" class="mx-auto boy-telescope mb-10 animate-slide-in-up" style="animation-delay: 0.8s;">
+        <a href="design_mockup_set1_main.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full text-lg md:text-xl transition duration-300 transform hover:scale-105 animate-slide-in-up" style="animation-delay: 1s;">
+            시작하기
+        </a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldScope - Landing Page 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0f9ff; /* Very light blue */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .card-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem; /* More rounded */
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* Stronger shadow */
+        }
+        .boy-telescope-alt {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            transform: scaleX(-1); /* Flipped horizontally */
+        }
+        @keyframes slideInDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        .animate-slide-down {
+            animation: slideInDown 0.8s ease-out forwards;
+        }
+        .animate-zoom-in {
+            animation: zoomIn 0.8s ease-out forwards;
+            animation-delay: 0.4s;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-900">
+    <div class="text-center p-10 md:p-16 card-container max-w-5xl mx-4 animate-zoom-in">
+
+        <h1 class="text-6xl md:text-7xl font-extrabold text-blue-800 mb-5 animate-slide-down" style="animation-delay: 0.4s;">WorldScope</h1>
+        <p class="text-2xl md:text-3xl text-gray-700 mb-12 italic animate-slide-down" style="animation-delay: 0.6s;">"세계를 비추는 아침, 당신의 시야를 넓히다."</p>
+        <img src="boy with scope.png" alt="Boy with Telescope" class="mx-auto boy-telescope-alt mb-12 animate-slide-down" style="animation-delay: 0.8s;">
+        <a href="design_mockup_set2_main.html" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-extrabold py-4 px-10 rounded-full text-xl md:text-2xl transition duration-300 transform hover:scale-105 animate-slide-down" style="animation-delay: 1s;">
+            지금 바로 시작하기
+        </a>
+    </div>
+</body>
+</html>

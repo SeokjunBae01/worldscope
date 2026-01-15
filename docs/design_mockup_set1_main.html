@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldScope - Main Page 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8fafc; /* Light gray-blue */
+        }
+        .world-map-placeholder {
+            background-image: url('../../public/globe.svg'); /* Using globe for map placeholder */
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            min-height: 500px;
+            background-color: #e0f2fe; /* Lighter blue for map background */
+            border-radius: 0.75rem; /* Rounded corners */
+        }
+        @keyframes slideInLeft {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes slideInRight {
+            from { transform: translateX(50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        .animate-slide-left {
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+        .animate-slide-right {
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800">
+    <header class="bg-white shadow-md p-4 flex flex-col md:flex-row items-center justify-between sticky top-0 z-10">
+        <div class="flex items-center mb-4 md:mb-0">
+            <img src="../../public/worldscope-logo.svg" alt="WorldScope Logo" class="h-10 mr-3">
+            <h1 class="text-2xl font-semibold text-blue-700">WorldScope</h1>
+        </div>
+        <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-4">
+            <label for="date-picker" class="text-gray-600">날짜:</label>
+            <input type="date" id="date-picker" class="border border-gray-300 rounded-md px-3 py-2 text-gray-700 focus:ring-blue-500 focus:border-blue-500">
+            <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md transition duration-300 shadow-md">로그인</button>
+        </div>
+    </header>
+
+    <main class="container mx-auto mt-8 p-4 md:p-6 lg:p-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8 text-center">오늘의 세계 정세 브리핑</h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 bg-white rounded-xl shadow-lg p-6 animate-slide-left">
+                <h3 class="text-xl md:text-2xl font-semibold mb-5 text-gray-700">세계 지도</h3>
+                <div class="world-map-placeholder w-full h-auto flex items-center justify-center text-gray-500 text-lg">
+                    <!-- Interactive map with country-specific headlines would be integrated here -->
+                    <p>세계 지도가 여기에 표시됩니다.</p>
+                </div>
+            </div>
+            <div class="lg:col-span-1 bg-white rounded-xl shadow-lg p-6 animate-slide-right">
+                <h3 class="text-xl md:text-2xl font-semibold mb-5 text-gray-700">국가별 주요 헤드라인</h3>
+                <ul class="space-y-4">
+                    <li class="border-b border-gray-200 pb-3 last:border-b-0">
+                        <h4 class="font-medium text-lg text-blue-600">미국: 새로운 경제 부양책 발표</h4>
+                        <p class="text-gray-600 text-sm mt-1">#경제 #정책</p>
+                        <a href="#" class="text-blue-500 hover:underline text-xs mt-1 inline-block">더 보기</a>
+                    </li>
+                    <li class="border-b border-gray-200 pb-3 last:border-b-0">
+                        <h4 class="font-medium text-lg text-green-600">유럽: 기후 변화 대응을 위한 정상 회담</h4>
+                        <p class="text-gray-600 text-sm mt-1">#환경 #정치</p>
+                        <a href="#" class="text-blue-500 hover:underline text-xs mt-1 inline-block">더 보기</a>
+                    </li>
+                    <li class="border-b border-gray-200 pb-3 last:border-b-0">
+                        <h4 class="font-medium text-lg text-red-600">중국: 기술 기업 규제 강화</h4>
+                        <p class="text-gray-600 text-sm mt-1">#산업 #규제</p>
+                        <a href="#" class="text-blue-500 hover:underline text-xs mt-1 inline-block">더 보기</a>
+                    </li>
+                    <li class="border-b border-gray-200 pb-3 last:border-b-0">
+                        <h4 class="font-medium text-lg text-purple-600">일본: 지진 피해 복구 지원</h4>
+                        <p class="text-gray-600 text-sm mt-1">#재난 #사회</p>
+                        <a href="#" class="text-blue-500 hover:underline text-xs mt-1 inline-block">더 보기</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

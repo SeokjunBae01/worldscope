@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* WorldScope Design System - Set 3 Dark Theme Colors */
+  --color-primary-bg: #1a202c; /* bg-gray-900 유사 */
+  --color-secondary-bg: #2d3748; /* bg-gray-800 유사 */
+  --color-accent-blue: #60a5fa; /* text-blue-400 */
+  --color-button-blue: #2563eb; /* bg-blue-600 */
+  --color-text-primary: #f7fafc; /* text-gray-100 */
+  --color-text-secondary-light: #d1d5db; /* text-gray-300 */
+  --color-text-secondary-dark: #a0aec0; /* text-gray-400 */
+  --color-text-lightest: #ffffff; /* text-gray-50 */
+  --color-border-dark: #4a5568; /* border-gray-600/700 */
+}
+
+body {
+  background-color: var(--color-primary-bg);
+  color: var(--color-text-primary);
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom CSS for Cards */
+.card-bg {
+  background-color: var(--color-secondary-bg);
+}
+
+/* Custom CSS for Header */
+.header-bg {
+  background-color: var(--color-secondary-bg);
+  border-bottom: 1px solid var(--color-border-dark);
+}
